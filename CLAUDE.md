@@ -224,3 +224,11 @@ appears in `site.categories.*` listings or the calendar):
 - Site credits: Acknowledges creation by Ben using Jekyll and Feeling Responsive theme
 - Organization: MTRA is a nonprofit with volunteer board representing Western Slope dirt bikers
 - Funding: Through annual membership fees, donations, and grants
+
+## Work Log
+
+Volunteer time on this site is tracked for annual reporting. When work reaches a
+stopping point (a PR is opened or merged, or the user is wrapping up), use the
+`log-site-work` skill if it is available. It suggests an hours estimate and must
+get the user's confirmation before logging anything. Offer once per piece of work,
+and skip it for quick questions. If the skill isn't available, ignore this section.
