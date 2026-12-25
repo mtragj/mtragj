@@ -215,9 +215,9 @@ appears in `site.categories.*` listings or the calendar):
 
 ## Git Workflow
 
-- **Main branch**: `gh-pages` (used for GitHub Pages deployment and PRs)
+- **Main branch**: `main` (used for GitHub Pages deployment and PRs)
 - **Current branch**: Feature branches typically prefixed with `minor/` (e.g., `minor/biks_coffee_event`)
-- Site automatically deploys from `gh-pages` branch
+- Site automatically deploys from `main` branch
 
 ## Key Customizations
 
