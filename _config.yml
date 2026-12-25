@@ -42,8 +42,8 @@ urlimg: 'https://mtragj.org/images/'
 
 
 
-# Logo size is 600x80 pixels
-logo: "MTRA_banner_logo_thin_outline.png"
+# Header text overlay (SVG, displays at 539x108 pixels)
+logo: "mtra_banner_stencil.svg"
 
 # Plugins
 plugins:
