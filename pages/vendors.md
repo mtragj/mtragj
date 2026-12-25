@@ -5,6 +5,8 @@ subheadline: "Vendors"
 teaser: "These local vendors have contributed to the club and local riding community, please thank them by giving them your business. Check with each vendor for <b>special discounts</b> for MTRA members!" 
 # categories:
 #     - design
+header:
+    image_fullwidth: "singletrack_plains_header.png"
 permalink: "/vendors/"
 ---
 <!--more-->
