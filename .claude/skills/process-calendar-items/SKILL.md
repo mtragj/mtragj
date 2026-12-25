@@ -30,10 +30,10 @@ If an issue has `content` but none of the type labels above, skip it and warn th
 
 ### 3. Create a New Branch
 
-Create a branch from `gh-pages`:
+Create a branch from `main`:
 ```bash
-git checkout gh-pages
-git pull origin gh-pages
+git checkout main
+git pull origin main
 git checkout -b content/process-calendar-items-YYYY-MM-DD
 ```
 Use today's date in the branch name.
