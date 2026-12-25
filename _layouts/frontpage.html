@@ -127,6 +127,18 @@ format: frontpage
               {% endfor %}
                 <li class="text-right"><a href="{{ site.url }}{{ site.baseurl }}/calendar/"><strong>{{ site.data.language.more }}</strong></a></li>
             </ul>
+
+            {% comment %} Newest news posts, regardless of date; older ones drop off as new ones are added {% endcomment %}
+            {% assign news_posts = site.categories.news | sort: 'date' | reverse %}
+            {% if news_posts.size > 0 %}
+            <p><strong>Latest News</strong></p>
+            <ul class="side-nav">
+              {% for post in news_posts limit:2 %}
+                <li><a href="{{ site.url }}{{ site.baseurl }}{{ post.url }}">{% if post.subheadline %}{{ post.subheadline }} &middot; {% endif %}<strong>{{ post.title }}</strong></a></li>
+              {% endfor %}
+                <li class="text-right"><a href="{{ site.url }}{{ site.baseurl }}/news/"><strong>{{ site.data.language.more }}</strong></a></li>
+            </ul>
+            {% endif %}
         </div>
     </div>
 {% endunless %}
